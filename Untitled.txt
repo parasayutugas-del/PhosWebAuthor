@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Phosphophylitte - Global Author & Storyteller</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="images/icon.png">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo-container">
+            <img src="images/logo.png" alt="Phosphophylitte Crystal Logo" class="logo">
+            <h1>Phosphophylitte</h1>
+        </div>
+        <nav id="main-nav">
+            <a href="#home" class="active">Home</a>
+            <a href="#create">✍️ Create New</a>
+            <a href="#posts">📖 See Posts</a>
+            <a href="#search">🔍 Search</a>
+            <a href="#about">💎 About P.</a>
+        </nav>
+        <button id="mobile-menu-btn" aria-label="Toggle Navigation">
+            <i class="fa-solid fa-bars"></i>
+        </button>
+    </header>
+
+    <main>
+        <section id="home" class="hero-section">
+            <h2>Welcome to the Crystal Archives</h2>
+            <p>Dive into worlds crafted by **Phosphophylitte**. Unearth untold stories and forgotten realms.</p>
+            <button class="cta-button">Start Reading Now</button>
+        </section>
+
+        <section id="create" class="create-section hidden">
+            <h3>✍️ Write Your Own Story</h3>
+            <form id="create-form">
+                <input type="text" placeholder="Title of Your Creation" required>
+                <textarea placeholder="Begin your tale here..." rows="10" required></textarea>
+                <button type="submit">Publish Post</button>
+            </form>
+        </section>
+        
+        <section id="posts" class="posts-section">
+            <h3>📖 Latest Luminescence</h3>
+            <div id="post-feed">
+                <article class="post-card">
+                    <h4>The Emerald Spires</h4>
+                    <p>A short fantasy tale of floating islands...</p>
+                    <a href="#">Read More →</a>
+                </article>
+                <article class="post-card">
+                    <h4>Code Blue: Chapter 3</h4>
+                    <p>Sci-fi adventure continues...</p>
+                    <a href="#">Read More →</a>
+                </article>
+            </div>
+        </section>
+
+        <section id="search" class="search-section hidden">
+            <h3>🔍 Search the Archives</h3>
+            <input type="text" id="search-input" placeholder="Search by title, tag, or author...">
+            <div id="search-results">
+                <p>Type above to find your next favorite story.</p>
+            </div>
+        </section>
+
+        <section id="about" class="about-section hidden">
+            <h3>💎 About Phosphophylitte</h3>
+            <p>Phosphophylitte is an author dedicated to blending **fantasy**, **sci-fi**, and **real-world** emotions into compelling narratives. Named after the rare, beautiful, and fragile crystal, the works often explore themes of beauty, fragility, and inner light.</p>
+            <div class="social-links">
+                <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                <a href="#"><i class="fa-brands fa-twitter"></i></a>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Phosphophylitte. All rights reserved. | **Illuminate Your Story.**</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

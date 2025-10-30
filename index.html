@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Phosphophylitte - The Archives of Light</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="images/icon.png">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo-container">
+            <img src="images/logo.png" alt="Phosphophylitte Crystal Logo" class="logo">
+            <h1>Phosphophylitte</h1>
+        </div>
+        <nav id="main-nav">
+            <a href="#home" class="nav-link active">Home</a>
+            <a href="#create" class="nav-link"> Create</a>
+            <a href="#posts" class="nav-link"> Archives</a>
+            <a href="#search" class="nav-link"> Search</a>
+            <a href="#about" class="nav-link">💎 About</a>
+        </nav>
+        <button id="mobile-menu-btn" aria-label="Toggle Navigation">
+            <i class="fa-solid fa-bars"></i>
+        </button>
+    </header>
+
+    <main>
+        <section id="home" class="hero-section">
+            <div class="hero-content">
+                <h2>Welcome to the Archives of Light</h2>
+                <p class="subtitle">A space for elegant narratives and illuminated tales. Dive deep into worlds crafted with the fragility and beauty of Phosphophylitte.</p>
+                <button class="cta-button">Begin Your Journey →</button>
+            </div>
+        </section>
+
+        <section id="create" class="create-section hidden">
+            <h3>Illuminate a New Story</h3>
+            <p class="section-description">Craft your thoughts into light. All contributions are valued in this growing archive.</p>
+            <form id="create-form">
+                <input type="text" placeholder="Title: The Luminescence of..." required>
+                <textarea placeholder="The first chapter awaits your touch..." rows="12" required></textarea>
+                <div class="form-footer">
+                    <input type="text" placeholder="#tags, separated by commas">
+                    <button type="submit" class="submit-button">Publish Light</button>
+                </div>
+            </form>
+        </section>
+        
+        <section id="posts" class="posts-section">
+            <h3>The Latest Luminescence</h3>
+            <p class="section-description">Explore the newest entries in the crystal archive, from epic fantasy to thoughtful essays.</p>
+            <div id="post-feed">
+                <article class="post-card">
+                    <h4>The Geometry of Dreams</h4>
+                    <p class="post-meta">Fantasy | Dec 12, 2024</p>
+                    <a href="#" class="read-link">Read Archive →</a>
+                </article>
+                <article class="post-card">
+                    <h4>Silicon & Soul: A Modern Dilemma</h4>
+                    <p class="post-meta">Sci-Fi/Essay | Dec 10, 2024</p>
+                    <a href="#" class="read-link">Read Archive →</a>
+                </article>
+                <article class="post-card">
+                    <h4>Whispers from the Fjord</h4>
+                    <p class="post-meta">Short Story | Dec 08, 2024</p>
+                    <a href="#" class="read-link">Read Archive →</a>
+                </article>
+            </div>
+        </section>
+
+        <section id="search" class="search-section hidden">
+            <h3> Search the Global Archives</h3>
+            <p class="section-description">Find the exact story you seek. Search by title, tag, or core emotion.</p>
+            <input type="text" id="search-input" placeholder="Enter keywords: 'aether', 'fragility', 'blue', etc.">
+            <div id="search-results">
+                <p>Start typing to illuminate the search results...</p>
+            </div>
+        </section>
+
+        <section id="about" class="about-section hidden">
+            <h3>💎 About Phosphophylitte</h3>
+            <p>Phosphophylitte is more than a name—it is a philosophy. Named after the rare crystal known for its intense beauty and extreme fragility, this author crafts narratives that explore the duality of strength and vulnerability.Create your stories with your own desires and image. </p>
+            <p>Tone & Vision:Elegant fantasy, innovative sci-fi, and calm introspection. We believe the deepest truths are found in the most delicate places.</p>
+            <div class="social-links">
+                <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                <a href="#"><i class="fa-brands fa-tiktok"></i></a>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Phosphophylitte. All rights reserved. | Illuminate Your Story.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
